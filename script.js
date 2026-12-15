@@ -1,0 +1,1 @@
+const a=document.getElementById('area'),l=document.getElementById('log');a.onmouseover=()=>l.textContent='Курсор вошёл';a.onmouseout=()=>l.textContent='Курсор вышел';a.onmousemove=e=>l.textContent='X: '+e.offsetX+' Y: '+e.offsetY;
